@@ -1,28 +1,9 @@
-class Triangle:
-    def __init__(self, n):
-        self.n = n
+n = int(input("Saisir le nombre de lignes : "))
 
-    def generer(self):
-        lignes = []
-        for i in range(1, self.n + 1):
-            lignes.append("*" * i)
-        return lignes
+symbole1 = "*"
+symbole2 = "*"
 
-
-class Affichage:
-    def afficher(self, gauche, droite):
-        for i in range(len(gauche)):
-            print(gauche[i].ljust(len(gauche[-1]) + 3) + droite[i])
-
-
-# Programme principal
-n = int(input("Entrez un nombre: "))
-
-t1 = Triangle(n)
-t2 = Triangle(n)
-
-gauche = t1.generer()
-droite = t2.generer()
-
-aff = Affichage()
-aff.afficher(gauche, droite)
+for i in range(n):
+    print(symbole1.ljust(n + 3) + symbole2)
+    symbole1 = symbole1 + "*"
+    symbole2 = symbole2 + "*"
